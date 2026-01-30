@@ -1,3 +1,4 @@
 <?php
-//controller recebe requisição e carrega página inicial
-loadView('menu');
+//controller recebe requisição, verificalogin e carrega página inicial
+requireValidSession();
+loadTemplateView('menu');
